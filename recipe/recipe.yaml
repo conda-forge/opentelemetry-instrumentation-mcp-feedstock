@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-mcp
-  version: "0.63.1"
+  version: "0.64.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_mcp-${{ version }}.tar.gz
-  sha256: c87f328351b1869296def7bf9d307f58cd81e208fccde0ec2d9a5029c6ecf9aa
+  sha256: 3ebe2d9aa6bf98bc12b7c86ffea1a1644eff9a79c56869187acea5a8f7ee8e54
 
 build:
   number: 0
